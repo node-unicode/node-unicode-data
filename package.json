@@ -46,7 +46,7 @@
 		"jsesc": "^3.1.0",
 		"lodash.template": "^4.18.1",
 		"oxfmt": "^0.73.0",
-		"regenerate": "^1.4.2",
+		"regenerate": "^1.5.0",
 		"unicode-loose-match": "^3.0.0",
 		"unicode-property-aliases": "^3.0.0",
 		"unicode-property-value-aliases": "^4.0.0"
